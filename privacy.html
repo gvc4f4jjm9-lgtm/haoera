@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 — HAOERA</title>
+  <meta name="description" content="HAOERA 隐私政策。说明本地数据、Apple 支付，以及开发者实际能访问的范围。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="brand" href="https://gvc4f4jjm9-lgtm.github.io/haoera/">HAOERA</a>
+      <nav>
+        <a href="https://gvc4f4jjm9-lgtm.github.io/haoera/">首页</a>
+        <a href="https://gvc4f4jjm9-lgtm.github.io/haoera/support.html">支持</a>
+        <a href="https://gvc4f4jjm9-lgtm.github.io/haoera/privacy.html" aria-current="page">隐私</a>
+        <a href="terms.html">协议</a>
+        <a href="contact.html">联系</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <p class="kicker">PRIVACY</p>
+      <h1>隐私政策</h1>
+      <p class="lead">生效日期：2026年11月26日。适用于 iOS 应用 HAOERA，包名 com.hao.xianying，版本 1.0。联系邮箱 <a href="mailto:2216563153@qq.com">2216563153@qq.com</a>。</p>
+      <p>这份说明按当前代码能核对到的行为来写。主要影像处理在本机完成。这不等于「没有任何数据会离开这台手机」：付款、系统备份，以及你在系统里打开的诊断共享，由 Apple 按它自己的规则处理。</p>
+
+      <h2>1. 留在这台手机上的数据</h2>
+      <p>照片、编辑参数、个人预设、滤镜收藏、你导入的 LUT、贴纸和展示墙，写在这个 App 的沙盒里。开发者没有账号系统，也没有自己的照片服务器，读不到这些文件。</p>
+      <p>设置项存在本机的 UserDefaults。隐私清单声明了 UserDefaults（原因 CA92.1）和文件时间戳（原因 C617.1）。这两项是系统要求的 API 用途说明，不是把内容上传到开发者。</p>
+      <p>人脸和主体识别、抠图使用 Apple 的 Vision，在本机完成。代码路径不把图像发到外部识别服务。</p>
+
+      <h2>2. 系统权限</h2>
+      <ul>
+        <li>相机：拍摄样片。</li>
+        <li>读取照片：导入你选中的照片，定位拍过的底片。</li>
+        <li>写入照片：在你选择保存或导出时写入相册。</li>
+      </ul>
+      <p>当前工程没有麦克风、定位、通讯录、追踪（App Tracking Transparency）的用途说明。隐私清单里追踪为否，收集的数据类型列表为空。</p>
+
+      <h2>3. Apple 处理的数据</h2>
+      <p>打赏使用 StoreKit 的消耗型项目，不解锁功能。开发者不收集银行卡号、Apple ID 密码或账单地址，也不把收据发到自己的服务器。扣款、收据和退款由 Apple 处理。</p>
+      <p>如果你打开了 iCloud 或电脑备份，系统备份可能包含这个 App 的沙盒数据。那是 Apple 的设备备份，不是 HAOERA 的同步服务。</p>
+      <p class="note">待开发者确认：是否在 App Store Connect 打开了「与开发者共享」的崩溃或诊断日志。当前代码里没有第三方崩溃收集 SDK。</p>
+
+      <h2>4. 第三方</h2>
+      <p>工程里没有接入分析、广告或统计 SDK。内置贴纸包含 Microsoft Fluent Emoji 的图片文件，按随附许可放在 App 里；使用贴纸不会把图片上传给素材作者。</p>
+      <p>代码中没有把用户照片发到开发者服务器的网络上传。待开发者确认：上架包是否还会加入当前源码里没有的 SDK。</p>
+
+      <h2>5. 开发者实际能看到的</h2>
+      <p>开发者能看到的是你主动发到 2216563153@qq.com 的邮件。看不到你的图库、预设和 LUT。</p>
+
+      <h2>6. 删除</h2>
+      <p>删除 App 会删除沙盒里的图库、预设和 LUT。系统相册里已经导出的照片要在相册里另删。</p>
+
+      <h2>7. 还不能写成定论的事</h2>
+      <ul>
+        <li>待开发者确认：中国大陆备案号尚未取得，本页不声称已经完成备案。</li>
+        <li>待开发者确认：经营主体对外名称是否只用个人姓名。</li>
+      </ul>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">HAOERA · <a href="mailto:2216563153@qq.com">2216563153@qq.com</a></div>
+  </footer>
+</body>
+</html>
